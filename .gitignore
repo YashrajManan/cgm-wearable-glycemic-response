@@ -1,0 +1,35 @@
+# --- Private learning files (study material, not the public portfolio piece) ---
+PROJECT_NARRATIVE.md
+WORKFLOW.md
+INTERVIEW_QA.md
+INTERPRETATION.md
+*_Learning_Compendium.pdf
+*_pipeline_diagram.png
+*_pipeline.png
+
+# --- Practice / draft / personal-run notebooks (only the clean final notebook is pushed) ---
+CGM_Wearable_Glycemic_Response_01_blank.ipynb
+CGM_Wearable_Glycemic_Response_01_blank_corrected.ipynb
+CGM_Wearable_Glycemic_Response_01_KAGGLE.ipynb
+*tried_practiced_ran_hands_on_effort*.ipynb
+*_blank*.ipynb
+
+# --- Ad hoc debugging / verification scripts (not part of the deliverable) ---
+_verify_*.py
+_build_*.py
+_debug_*.py
+
+# --- The raw dataset (huge, not something to version-control; downloaded via README's curl/wget command) ---
+big-ideas-glycemic-wearable-1.1.3/
+*.zip
+
+# --- Jupyter / Python housekeeping ---
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.virtual_documents/
+
+# --- Editor / OS junk ---
+.vscode/
+.DS_Store
+Thumbs.db
